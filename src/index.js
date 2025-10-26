@@ -15,5 +15,5 @@ async function main() {
     }
 }
 
-// Main function execution
+// Main function execution and run
 main();
